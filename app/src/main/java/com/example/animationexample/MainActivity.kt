@@ -20,15 +20,7 @@ class MainActivity : AppCompatActivity() {
         }
         val rv = findViewById<RecyclerView>(R.id.rv)
 
-        val items = listOf(
-            ExampleItem("Карточка"),
-            ExampleItem("Карточка"),
-            ExampleItem("Карточка"),
-            ExampleItem("Карточка"),
-            ExampleItem("Карточка"),
-            ExampleItem("Карточка"),
-            ExampleItem("Карточка"),
-        )
+        val items = List(50) { ExampleItem("Карточка ${it + 1}") }
 
         rv.layoutManager = LinearLayoutManager(this, RecyclerView.VERTICAL, false)
         rv.adapter = ElementsAdapter(items)
