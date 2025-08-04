@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AnimationExample</string>
+    <string name="example_string_text">Карточка</string>
+</resources>
